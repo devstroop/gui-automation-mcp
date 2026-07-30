@@ -1,4 +1,4 @@
-# sys-mcp
+# GUI Automation MCP
 
 MCP server for system automation — screen capture, OCR, input control, window management, file system, process monitoring, and MCP server passthrough.
 
